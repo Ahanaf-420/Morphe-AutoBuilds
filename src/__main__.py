@@ -562,8 +562,6 @@ def run_build(app_name: str, source: str, arch: str = "universal") -> str:
                 str(apksigner), "sign", "--verbose",
                 "--ks", "keystore/public.jks",
                 "--ks-pass", "Morphe",
-                "--key-pass", "",
-                "--ks-key-alias", "",
                 "--in", str(output_apk), "--out", str(signed_apk)
             ], capture=True, stream=True)
         except Exception as e:
@@ -575,8 +573,6 @@ def run_build(app_name: str, source: str, arch: str = "universal") -> str:
                 "--min-sdk-version", "21",
                 "--ks", "keystore/public.jks",
                 "--ks-pass", "Morphe",
-                "--key-pass", "",
-                "--ks-key-alias", "",
                 "--in", str(output_apk), "--out", str(signed_apk)
             ], capture=True, stream=True)
 
