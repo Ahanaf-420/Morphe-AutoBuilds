@@ -1,40 +1,17 @@
 {
-  "patch-list": [
-  {
-      "app_name": "tiktok",
-      "source": "hushfeed"
-    },
-    {
-      "app_name": "youtube",
-      "source": "morphe"
-    },
-    {
-      "app_name": "youtube-music",
-      "source": "morphe"
-    },
-    {
-      "app_name": "reddit",
-      "source": "morphe"
-    },
-    {
-      "app_name": "instagram",
-      "source": "hushgram"
-    },
-    {
-      "app_name": "pinterest",
-      "source": "hushpinterest"
-    },
-    {
-      "app_name": "threads"
-      "source": "hushthreads"
-    },
-    { 
-      "app_name": "facebook"
-      "source": "hushfacebook"
-    },
-    {
-      "app_name": "messenger"
-      "source": "hushmessenger"
-    }
+  "patch_list": [
+    { "app_name": "youtube", "source": "morphe" },
+    { "app_name": "facebook", "source": "hushFacebook" },
+    { "app_name": "messenger", "source": "hushMessenger" },
+    { "app_name": "instagram", "source": "hushGram" },
+    { "app_name": "threads", "source": "hushThreads" },
+    { "app_name": "tiktok", "source": "hushFeed" },
+    { "app_name": "pinterest", "source": "hushPinterest" },
+    { "app_name": "discord", "source": "bettercord"},
+    { "app_name": "proton-mail", "source": "hxreborn" },
+    { "app_name": "proton-authenticator", "source": "hxreborn" },
+    { "app_name": "proton-pass", "source": "hxreborn" },
+    { "app_name": "proton-vpn", "source": "hxreborn" },
+    { "app_name": "canva", "source": "rushiranpise" }
   ]
 }
