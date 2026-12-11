@@ -1,42 +1,67 @@
 [
   {
-    "app_name": "youtube-music",
+    "app_name": "youtube",
     "source": "morphe",
     "arches": ["arm64-v8a", "armeabi-v7a"]
   },
   {
-    "app_name": "google-photos",
-    "source": "rookie",
+    "app_name": "facebook",
+    "source": "hushfacebook",
     "arches": ["arm64-v8a", "armeabi-v7a"]
-  },
-  {
-    "app_name": "cake",
-    "source": "custom-patches",
-    "arches": ["arm64-v8a", "armeabi-v7a"]
-  },
-    {
-    "app_name": "instagram",
-    "source": "piko",
-    "arches": ["arm64-v8a"]
-  },
-  {
-    "app_name": "phone",
-    "source": "taknok",
-    "arches": ["arm64-v8a", "armeabi-v7a"]
-  },
-  {
-    "app_name": "pokecardex",
-    "source": "almewty",
-    "arches": ["arm64-v8a"]
   },
   {
     "app_name": "messenger",
-    "source": "revanced",
+    "source": "hushmessenger",
     "arches": ["arm64-v8a", "armeabi-v7a"]
   },
   {
-    "app_name": "mark",
-    "source": "paresh",
-    "arches": ["armeabi-v7a"]
+    "app_name": "instagram",
+    "source": "hushgram",
+    "arches": ["arm64-v8a", "armeabi-v7a"]
+  },
+  {
+    "app_name": "threads",
+    "source": "hushthreads",
+    "arches": ["arm64-v8a", "armeabi-v7a"]
+  },
+  {
+    "app_name": "tiktok",
+    "source": "hushfeed",
+    "arches": ["arm64-v8a", "armeabi-v7a"]
+  },
+  {
+    "app_name": "pinterest",
+    "source": "hushpinterest",
+    "arches": ["arm64-v8a", "armeabi-v7a"]
+  },
+  {
+    "app_name": "discord",
+    "source": "bettercord",
+    "arches": ["arm64-v8a", "armeabi-v7a"]
+  },
+  {
+    "app_name": "proton-mail",
+    "source": "hxreborn",
+    "arches": ["arm64-v8a", "armeabi-v7a"]
+  },
+  {
+    "app_name": "proton-authenticator",
+    "source": "hxreborn",
+    "arches": ["arm64-v8a", "armeabi-v7a"]
+  },
+  {
+    "app_name": "proton-pass",
+    "source": "hxreborn",
+    "arches": ["arm64-v8a", "armeabi-v7a"]
+  },
+  {
+    "app_name": "proton-vpn",
+    "source": "hxreborn",
+    "arches": ["arm64-v8a", "armeabi-v7a"]
+  },
+  {
+    "app_name": "canva",
+    "source": "rushiranpise",
+    "arches": ["arm64-v8a", "armeabi-v7a"]
   }
 ]
